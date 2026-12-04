@@ -41,6 +41,9 @@
 | 3 | npm i -D tsx | Instalar o `tsx` | Adicionou dependência de desenvolvimento | Permite executar TypeScript diretamente |
 | 3 | npm i dotenv | Instalar o `dotenv` | Adicionou dependência ao `package.json` | Carrega variáveis do `.env` |
 | 3 | npm run dev | Rodar o backend | Iniciou o servidor na porta 3000 | Executa o script `dev` do `package.json` |
+| 5 | npm create vite@latest web -- --template react-ts | Criar o projeto React com Vite | Criou a pasta `web` com estrutura React + TypeScript | O Vite cria o projeto a partir do template indicado |
+| 5 | cd web | Entrar na pasta do frontend | Passou a executar comandos dentro de `web` | Muda o diretório atual |
+| 5 | npm run dev | Rodar o frontend | Iniciou o servidor de desenvolvimento do Vite | Executa o script `dev` do `package.json` |
 
 ## Erros e correções
 

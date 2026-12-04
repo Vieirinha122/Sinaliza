@@ -2,8 +2,8 @@
 
 ## Situação atual
 
-- **Fase atual:** 3 — Casca do backend (concluída).
-- **Estado:** backend rodando com Express, TypeScript, endpoint `/health`, variável de ambiente `PORT` e `dotenv`.
+- **Fase atual:** 5 — Casca do frontend (em andamento).
+- **Estado:** projeto React criado com Vite, `App.tsx` simplificado e servidor rodando.
 - **Ponto de partida:** começando terminal, desenvolvimento fullstack e Machine Learning do zero.
 - **Objetivo final:** aplicação com Git, login, permissões e deploy.
 
@@ -26,6 +26,8 @@
 | 1 — Ambiente | Concluída em 2026-12-04 | Verificar ferramentas e abrir o projeto no editor | Navegar entre pastas pelo terminal |
 | 2 — Git e repositório | Concluída em 2026-12-04 | Iniciar repositório, preparar arquivos, commitar e conectar remoto | Revisar comandos de comparação e desfazer mudanças |
 | 3 — Casca do backend | Concluída em 2026-12-04 | Criar servidor Express com TypeScript, endpoint `/health` e variável de ambiente `PORT` | Revisar middlewares e estrutura de pastas |
+| 4 — UX e design system | Concluída em 2026-12-04 | Definir tema, paleta, tipografia, ícones e espaçamento | Aplicar tokens em componentes |
+| 5 — Casca do frontend | Em andamento | Criar projeto React com Vite e simplificar `App.tsx` | Entender estrutura do React e organização de componentes |
 
 ## Diagnóstico inicial da fase 1
 
@@ -50,6 +52,7 @@ Responder sem pesquisar primeiro, mesmo que a resposta seja “não sei”:
 - [x] Explicar alteração, stage e commit.
 - [x] Iniciar o backend e verificar seu endpoint de saúde.
 - [ ] Iniciar o frontend e identificar sua porta.
+- [x] Simplificar `App.tsx` e verificar se a página carrega.
 - [ ] Explicar uma requisição do React ao Express.
 - [ ] Explicar uma migration.
 - [ ] Diferenciar autenticação de autorização.

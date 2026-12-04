@@ -2,7 +2,7 @@
 
 Central de chamados com Machine Learning para sugerir categorias e encontrar chamados semelhantes, construída como uma trilha prática de desenvolvimento fullstack.
 
-> **Status atual:** fases 0 a 3 concluídas. A fase 4, UX e design system, está em andamento. O backend básico já está rodando.
+> **Status atual:** fases 0 a 4 concluídas. A fase 5, casca do frontend, está em andamento. O backend básico já está rodando.
 
 ## Objetivo
 
