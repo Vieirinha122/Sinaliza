@@ -2,8 +2,8 @@
 
 ## Situação atual
 
-- **Fase atual:** 1 — Terminal e preparação do ambiente (concluída).
-- **Estado:** ambiente verificado; projeto aberto no editor; Git ainda não inicializado.
+- **Fase atual:** 2 — Git e repositório (concluída).
+- **Estado:** ambiente verificado, Git inicializado, branch `main` e repositório remoto conectados.
 - **Ponto de partida:** começando terminal, desenvolvimento fullstack e Machine Learning do zero.
 - **Objetivo final:** aplicação com Git, login, permissões e deploy.
 
@@ -24,6 +24,7 @@
 |---|---|---|---|
 | 0 — Escopo | Concluída em 2026-12-04 | Ainda não avaliado | Diferença entre as partes da arquitetura |
 | 1 — Ambiente | Concluída em 2026-12-04 | Verificar ferramentas e abrir o projeto no editor | Navegar entre pastas pelo terminal |
+| 2 — Git e repositório | Concluída em 2026-12-04 | Iniciar repositório, preparar arquivos, commitar e conectar remoto | Revisar comandos de comparação e desfazer mudanças |
 
 ## Diagnóstico inicial da fase 1
 
@@ -45,7 +46,7 @@ Responder sem pesquisar primeiro, mesmo que a resposta seja “não sei”:
 - [x] Abrir o terminal e descobrir em qual pasta estou.
 - [ ] Navegar até uma pasta informada.
 - [x] Verificar versões das ferramentas.
-- [ ] Explicar alteração, stage e commit.
+- [x] Explicar alteração, stage e commit.
 - [ ] Iniciar o backend e verificar seu endpoint de saúde.
 - [ ] Iniciar o frontend e identificar sua porta.
 - [ ] Explicar uma requisição do React ao Express.

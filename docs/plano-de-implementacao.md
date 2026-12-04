@@ -6,7 +6,7 @@
 
 - [x] Fase 0 — Escopo e documentação inicial
 - [x] Fase 1 — Terminal e preparação do ambiente
-- [ ] Fase 2 — Git e repositório
+- [x] Fase 2 — Git e repositório
 - [ ] Fase 3 — Casca do backend
 - [ ] Fase 4 — UX e design system
 - [ ] Fase 5 — Casca do frontend

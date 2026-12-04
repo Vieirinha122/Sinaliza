@@ -24,6 +24,14 @@
 | 1 | python --version | Confirmar versão do Python | Mostrou `Python 3.14.7` | Consulta a versão do Python |
 | 1 | pip --version | Confirmar versão do pip | Mostrou `pip 26.2.1 from C:\Python314\Lib\site-packages\pip (python 3.14)` | Consulta a versão do pip e onde ele está |
 | 1 | Executável completo do Antigravity | Abrir a pasta atual na IDE | Abriu o painel de agentes, não a IDE | O executável existe, mas o comando não está registrado no PATH |
+| 2 | git init | Transformar a pasta em repositório Git | Criou o repositório vazio | Cria a pasta oculta `.git` para guardar o histórico |
+| 2 | git status | Ver o estado do repositório | Mostrou arquivos não rastreados | Consulta o estado atual sem alterar nada |
+| 2 | git add . | Preparar arquivos para o commit | Moveu os arquivos para a área de preparação | Marca arquivos para entrar no próximo commit |
+| 2 | git commit -m | Registrar o primeiro commit | Criou o commit `18b89d7` | Salva o histórico com a mensagem informada |
+| 2 | git branch -m main | Renomear a branch atual para `main` | A branch atual ficou como `main` | `-m` move/renomeia a branch atual |
+| 2 | git remote add origin | Apontar para o repositório remoto | Registrou o remoto `origin` | Liga o repositório local a um endereço remoto |
+| 2 | git push -u origin main | Enviar a branch local para o remoto | Criou `origin/main` e definiu o rastreio | Publica o histórico e liga local e remoto |
+| 2 | git log --oneline | Ver o histórico resumido | Mostrou o commit mais recente | Lista os commits de forma compacta |
 
 ## Erros e correções
 
