@@ -1,0 +1,73 @@
+# Sinaliza — Caderno de comandos
+
+> Preencher depois de executar cada comando, com minhas próprias palavras. Não registrar senhas, tokens, strings completas de conexão ou URLs com credenciais.
+
+## Versões do ambiente
+
+| Ferramenta | Versão | Para que serve, com minhas palavras | Data |
+|---|---|---|---|
+| Node.js | 22.14.0 | Ambiente que executa JavaScript fora do navegador | 2026-12-04 |
+| npm | 10.9.2 | Gerenciador de pacotes do Node | 2026-12-04 |
+| Git | 2.54.0.windows.1 | Versiona o projeto e guarda o histórico de alterações | 2026-12-04 |
+| Python | 3.14.7 | Linguagem e ambiente usados no lado de Machine Learning | 2026-12-04 |
+| pip | 26.2.1 | Gerenciador de pacotes do Python | 2026-12-04 |
+
+## Comandos executados
+
+| Fase | Comando | O que eu esperava | O que aconteceu | Por que funcionou |
+|---|---|---|---|---|
+| 1 | pwd | Mostrar onde eu estava | Mostrou `C:\PROJETOS_PESSOAIS\Sinaliza` | Pergunta a pasta atual ao terminal |
+| 1 | ls | Listar o conteúdo da pasta | Mostrou `docs` e `README.md` | Lista o que está dentro da pasta atual |
+| 1 | node -v | Confirmar versão do Node | Mostrou `v22.14.0` | Consulta a versão do programa |
+| 1 | npm -v | Confirmar versão do npm | Mostrou `10.9.2` | Consulta a versão do gerenciador de pacotes |
+| 1 | git --version | Confirmar versão do Git | Mostrou `git version 2.54.0.windows.1` | Consulta a versão instalada |
+| 1 | python --version | Confirmar versão do Python | Mostrou `Python 3.14.7` | Consulta a versão do Python |
+| 1 | pip --version | Confirmar versão do pip | Mostrou `pip 26.2.1 from C:\Python314\Lib\site-packages\pip (python 3.14)` | Consulta a versão do pip e onde ele está |
+| 1 | Executável completo do Antigravity | Abrir a pasta atual na IDE | Abriu o painel de agentes, não a IDE | O executável existe, mas o comando não está registrado no PATH |
+
+## Erros e correções
+
+| Comando ou ação | Erro | Minha interpretação inicial | Causa real | Correção |
+|---|---|---|---|---|
+| `antigravity .` | Comando não reconhecido | Achei que a IDE não estava instalada | O nome do executável não está no PATH | Abri a pasta pelo botão `Open IDE` do painel do Antigravity |
+
+## Comandos que quero dominar
+
+### Terminal
+
+| Comando | Quando usar | Exemplo meu |
+|---|---|---|
+| | | |
+
+### Git
+
+| Comando | Quando usar | O que conferir antes |
+|---|---|---|
+| | | |
+
+### Dependências e execução
+
+| Comando | Em qual pasta executar | O que modifica ou inicia |
+|---|---|---|
+| | | |
+
+### Python e Machine Learning
+
+| Comando | Em qual ambiente executar | Resultado esperado |
+|---|---|---|
+| | | |
+
+### Deploy
+
+| Comando ou ação | Serviço afetado | Como verificar |
+|---|---|---|
+| | | |
+
+## Antes de repetir um comando desconhecido
+
+1. Em qual pasta estou?
+2. O comando altera arquivos, instala algo, inicia um processo ou só consulta informação?
+3. O que ele pode modificar?
+4. Como interrompo ou desfaço, se necessário?
+5. Qual resultado mostra que funcionou?
+6. A saída contém alguma credencial que não devo registrar?
