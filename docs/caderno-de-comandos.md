@@ -32,6 +32,15 @@
 | 2 | git remote add origin | Apontar para o repositório remoto | Registrou o remoto `origin` | Liga o repositório local a um endereço remoto |
 | 2 | git push -u origin main | Enviar a branch local para o remoto | Criou `origin/main` e definiu o rastreio | Publica o histórico e liga local e remoto |
 | 2 | git log --oneline | Ver o histórico resumido | Mostrou o commit mais recente | Lista os commits de forma compacta |
+| 3 | mkdir api | Criar a pasta do backend | Criou a pasta `api` | Cria um diretório |
+| 3 | npm init -y | Criar o `package.json` do backend | Criou o arquivo sem perguntas | Cria o `package.json` com valores padrão |
+| 3 | npm i express | Instalar o Express no backend | Adicionou dependência ao `package.json` | Instala pacote como dependência de execução |
+| 3 | npm i -D typescript @types/express @types/node | Instalar TypeScript e os tipos do Node/Express | Adicionou dependências de desenvolvimento | `-D` marca como dependência de desenvolvimento |
+| 3 | npx tsc --init | Criar o `tsconfig.json` | Criou o arquivo de configuração do TypeScript | O `tsc` é o compilador do TypeScript |
+| 3 | mkdir src | Criar a pasta do código-fonte | Criou a pasta `src` | Cria um diretório |
+| 3 | npm i -D tsx | Instalar o `tsx` | Adicionou dependência de desenvolvimento | Permite executar TypeScript diretamente |
+| 3 | npm i dotenv | Instalar o `dotenv` | Adicionou dependência ao `package.json` | Carrega variáveis do `.env` |
+| 3 | npm run dev | Rodar o backend | Iniciou o servidor na porta 3000 | Executa o script `dev` do `package.json` |
 
 ## Erros e correções
 

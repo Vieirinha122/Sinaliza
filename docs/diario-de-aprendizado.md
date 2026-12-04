@@ -2,8 +2,8 @@
 
 ## Situação atual
 
-- **Fase atual:** 2 — Git e repositório (concluída).
-- **Estado:** ambiente verificado, Git inicializado, branch `main` e repositório remoto conectados.
+- **Fase atual:** 3 — Casca do backend (concluída).
+- **Estado:** backend rodando com Express, TypeScript, endpoint `/health`, variável de ambiente `PORT` e `dotenv`.
 - **Ponto de partida:** começando terminal, desenvolvimento fullstack e Machine Learning do zero.
 - **Objetivo final:** aplicação com Git, login, permissões e deploy.
 
@@ -25,6 +25,7 @@
 | 0 — Escopo | Concluída em 2026-12-04 | Ainda não avaliado | Diferença entre as partes da arquitetura |
 | 1 — Ambiente | Concluída em 2026-12-04 | Verificar ferramentas e abrir o projeto no editor | Navegar entre pastas pelo terminal |
 | 2 — Git e repositório | Concluída em 2026-12-04 | Iniciar repositório, preparar arquivos, commitar e conectar remoto | Revisar comandos de comparação e desfazer mudanças |
+| 3 — Casca do backend | Concluída em 2026-12-04 | Criar servidor Express com TypeScript, endpoint `/health` e variável de ambiente `PORT` | Revisar middlewares e estrutura de pastas |
 
 ## Diagnóstico inicial da fase 1
 
@@ -47,7 +48,7 @@ Responder sem pesquisar primeiro, mesmo que a resposta seja “não sei”:
 - [ ] Navegar até uma pasta informada.
 - [x] Verificar versões das ferramentas.
 - [x] Explicar alteração, stage e commit.
-- [ ] Iniciar o backend e verificar seu endpoint de saúde.
+- [x] Iniciar o backend e verificar seu endpoint de saúde.
 - [ ] Iniciar o frontend e identificar sua porta.
 - [ ] Explicar uma requisição do React ao Express.
 - [ ] Explicar uma migration.
@@ -64,3 +65,11 @@ Responder sem pesquisar primeiro, mesmo que a resposta seja “não sei”:
 - Qual erro mais me ensinou: `antigravity .` não reconhecido, porque o comando não estava no PATH.
 - O que ainda não consigo explicar: navegar entre pastas pelo terminal e inicializar o Git.
 - Estou pronto para a próxima fase? Sim, porque já sei verificar o ambiente e abrir o projeto no editor.
+
+## Retrospectiva da fase 3
+
+- O que fiz sem ajuda: criar a pasta `api`, instalar o Express e o TypeScript, configurar o `tsconfig`, criar `src/server.ts`, usar `dotenv` e expor `/health`.
+- Onde precisei de dica: instalar tipos, iniciar o servidor e ler a variável `PORT` do ambiente.
+- Qual erro mais me ensinou: tentar usar `response` importado, quando o correto é usar o argumento da rota.
+- O que ainda não consigo explicar: middlewares e organização de pastas.
+- Estou pronto para a próxima fase? Sim, porque o backend básico já está funcionando.

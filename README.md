@@ -2,7 +2,7 @@
 
 Central de chamados com Machine Learning para sugerir categorias e encontrar chamados semelhantes, construída como uma trilha prática de desenvolvimento fullstack.
 
-> **Status atual:** planejamento concluído. A próxima etapa é a fase 1, preparação do terminal e do ambiente. Ainda não há código da aplicação.
+> **Status atual:** fases 0 a 3 concluídas. A fase 4, UX e design system, está em andamento. O backend básico já está rodando.
 
 ## Objetivo
 
@@ -26,6 +26,7 @@ A primeira versão incluirá:
 - [Diário de aprendizado](docs/diario-de-aprendizado.md)
 - [Revisão entre fases](docs/revisao-entre-fases.md)
 - [Caderno de comandos](docs/caderno-de-comandos.md)
+- [Guia de preparação de projeto](docs/guia-de-preparacao-de-projeto.md)
 
 A documentação viva da implementação fica neste repositório. As notas do Obsidian são usadas como material pessoal de estudo e revisão.
 
